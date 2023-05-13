@@ -4,4 +4,4 @@
 2. ALGO DE GIT TB PODEROSA HERRAMIENTA DE CONTROL DE VERSIONES 
 
 
-si quiere saber escríbame
+[para saber más, pinche aquí](Contacto)
